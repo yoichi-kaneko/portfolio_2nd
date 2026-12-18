@@ -24,7 +24,7 @@
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-tooltip": "6.0.13",
+    "react-tooltip": "6.0.14",
     "recharts": "3.11.3",
     "redis": "6.4.0",
     "three": "0.187.0"
